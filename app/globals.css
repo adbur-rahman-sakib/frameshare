@@ -1,26 +1,68 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #0b0b12;
+  --foreground: #f5f5f7;
+  --surface: #15151e;
+  --surface-2: #1c1c28;
+  --muted: #9a97ae;
+  --muted-2: #7a7890;
+  --border: rgba(255, 255, 255, 0.08);
+  --violet: #8b5cf6;
+  --violet-light: #b79cff;
+  --pink: #ff4d8d;
+  --pink-light: #ff9bc4;
+  --danger: #ff6b6b;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-muted: var(--muted);
+  --color-muted-2: var(--muted-2);
+  --color-border: var(--border);
+  --color-violet: var(--violet);
+  --color-violet-light: var(--violet-light);
+  --color-pink: var(--pink);
+  --color-pink-light: var(--pink-light);
+  --color-danger: var(--danger);
+  --font-display: var(--font-space-grotesk);
+  --font-sans: var(--font-plus-jakarta);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  color: var(--violet-light);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--pink-light);
+  text-decoration: underline;
+}
+
+input[type="range"] {
+  accent-color: var(--violet);
+}
+
+::selection {
+  background: var(--violet);
+  color: #fff;
+}
+
+.brand-gradient {
+  background-image: linear-gradient(135deg, var(--violet), var(--pink));
+}
+
+.brand-gradient-text {
+  background-image: linear-gradient(135deg, var(--violet), var(--pink));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
